@@ -1,1 +1,2 @@
-![pd_SchachOOP](https://user-images.githubusercontent.com/110061080/205286674-69282d94-fa6a-42e8-b76d-715053ce8989.jpg)
+
+![pd_SchachOOP](https://user-images.githubusercontent.com/110061080/205515876-3947abfa-38cf-4c8f-97d8-fd2a39d4b48c.jpg)
